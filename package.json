@@ -39,7 +39,7 @@
     "js-beautify": "^1.8.9",
     "jsdom": "^14.0.0",
     "lodash": "^4.17.11",
-    "mocha": "^6.0.2",
+    "mocha": "^11.7.5",
     "should": "^13.2.3",
     "tiny-worker": "^2.1.2"
   }
